@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebCraft Solutions - Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-dark text-light">
+    <header class="header-gradient py-3 sticky-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-dark">
+                <div class="container-fluid">
+                    <a class="navbar-brand fw-bold text-uppercase glitch-effect" href="index.html">
+                        <span class="me-2"></span>WebCraft Solutions
+                    </a>
+                    <button class="navbar-toggler neon-border" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link custom-link" href="index.html">Accueil</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link custom-link" href="about.html">À propos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active custom-link" href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="contact-section py-5">
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="section-header text-center mb-5">
+                        <h1 class="neon-heading">Contactez-nous</h1>
+                        <div class="divider mx-auto"></div>
+                        <p class="lead mt-4">Prêt à transformer votre vision en réalité digitale? Envoyez-nous un message !</p>
+                    </div>
+                    
+                    <div class="card contact-card border-0 p-4">
+                        <div class="alert alert-success d-none" id="form-success">
+                            Message envoyé avec succès !!!
+                            
+                        </div>
+                        
+                        <form id="contact-form" novalidate>
+                            <div class="mb-4 position-relative">
+                                <label for="name" class="form-label text-white">Nom</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-dark text-light border-glow">
+                                        <i class="bi bi-person"></i>
+                                    </span>
+                                    <input type="text" class="form-control form-control-lg bg-dark text-light border-glow" id="name" required>
+                                </div> 
+                                <div class="invalid-feedback position-absolute">
+                                    Veuillez saisir votre nom.
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4 position-relative">
+                                <label for="email" class="form-label text-white">Email</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-dark text-light border-glow">
+                                        <i class="bi bi-envelope"></i>
+                                    </span>
+                                    <input type="email" class="form-control form-control-lg bg-dark text-light border-glow" id="email" required>
+                                </div>
+                                <div class="invalid-feedback position-absolute text-white">
+                                    Veuillez saisir une adresse email valide.
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4 position-relative">
+                                <label for="message" class="form-label text-white">Message</label>
+                                <textarea class="form-control form-control-lg bg-dark text-light border-glow" id="message" rows="5" required></textarea>
+                                <div class="invalid-feedback position-absolute text-white">
+                                    Veuillez saisir votre message.
+                                </div>
+                            </div>
+                            
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-lg btn-primary neon-btn">
+                                    <span class="btn-text">Envoyer</span>
+                                    <i class="bi bi-send ms-2"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <div class="contact-info-card text-center p-4">
+                        <div class="icon-wrapper mb-3">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <h4>Adresse</h4>
+                        <p>13 Rue Victor Hugo<br>92600 Asnières-sur-seine France</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <div class="contact-info-card text-center p-4">
+                        <div class="icon-wrapper mb-3">
+                            <i class="bi bi-envelope-open"></i>
+                        </div>
+                        <h4>Email</h4>
+                        <p>webcraft-solutions@gmail.com<br>webcraft-support@gmail.com</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="contact-info-card text-center p-4">
+                        <div class="icon-wrapper mb-3">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+                        <h4>Téléphone</h4>
+                        <p>+33 6 16 91 81 00<br>+33 9 34 15 49 21</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-gradient text-center py-4">
+        <div class="container">
+            <div class="social-icons mb-3">
+                <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="social-icon"><i class="bi bi-github"></i></a>
+            </div>
+            <p class="mb-0">2025 WebCraft Solutions</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
